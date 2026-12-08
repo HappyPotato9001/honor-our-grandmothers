@@ -15,10 +15,6 @@ After Pages is enabled: `https://happypotato9001.github.io/honor-our-grandmother
 - Five memorial zones (timeline, scapegoating/language barriers, Stop AAPI Hate stats + testimonies, reflection mirror + before/after routine, resistance)
 - Pledge wall with localStorage
 
-## Deploy
-
-Push to `main`, then set GitHub Pages source to **Deploy from a branch** → `main` / `/ (root)`.
-
 ## Sources
 
 Page Act of 1875 · Chinese Exclusion Act of 1882 · Executive Order 9066 · Stop AAPI Hate National Reports · Ronald Takaki, *A Different Mirror*
