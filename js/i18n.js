@@ -32,14 +32,14 @@ window.MemorialI18n = {
       eyebrow: "Digital Memorial & Intersectional Archive",
       title: "In Plain Sight",
       subtitle: "A Memorial to Elderly Asian Women Targeted During COVID-19: Intersectional Memory, Elder Protection, and Solidarity",
-      lead: "What happens when a trip to the grocery store starts to feel unsafe? This memorial looks at how anti-Asian hate during COVID-19 changed everyday life for older Asian women and how neighbors stepped in to help.",
+      lead: "Stop AAPI Hate counted 824 reports against Asian American adults 60 and older from March 2020 to December 2021. A Bay Area survey found nearly half of older Asian adults changed daily routines out of fear. This memorial follows that research—and the people who organized escorts, reporting, and language access in response.",
       ctaArchive: "Enter the Memorial",
       ctaCandle: "Light a Tribute Candle"
     },
     zone1: {
       kicker: "Zone 1 · Historical Roots",
       title: "From the Page Act to Perpetual Foreigners",
-      intro: "Long before COVID-19, U.S. laws made it harder for some Asian immigrants to enter the country and reunite with family. Start with the Page Act of 1875 to see how those laws worked.",
+      intro: "The National Park Service calls the Page Act of 1875 the first restrictive federal immigration law aimed at Asia. Later statutes barred Chinese laborers, detained arrivals at Angel Island, and—under Executive Order 9066—incarcerated people of Japanese ancestry. Pew Research Center finds most Asian adults still report being treated as foreigners.",
       stepperLabel: "Historical milestones",
       prev: "← Previous",
       next: "Next →",
@@ -51,17 +51,17 @@ window.MemorialI18n = {
     zone2: {
       kicker: "Zone 2 · Ideological & Institutional Oppression",
       title: "Scapegoating & Language-Access Barriers",
-      intro: "Some Asian Americans were blamed for the spread of COVID-19. For some older adults, getting help meant finding someone who spoke their language or figuring out how to get to an appointment.",
+      intro: "Pew Research Center’s April 2021 survey documented pandemic-era blame and fear. RAND’s later study with older Chinese adults in Los Angeles County shows how language, transportation, and stigma blocked help after hate incidents.",
     },
     zone3: {
       kicker: "Zone 3 · Interpersonal & Intersectional Harm",
       title: "Race, Gender, and Age on Urban Streets",
-      intro: "The studies below look at different groups. Read them alongside the accounts of older Asian women to see how race, age, and gender can shape someone’s experience.",
+      intro: "Reporting data, women’s safety surveys, and Bay Area research describe different populations. Together with local reporting on Xiao Zhen Xie and GuiYing Ma, they show how age, race, and gender meet on ordinary streets.",
     },
     zone4: {
       kicker: "Zone 4 · Internalized Oppression & Reflection",
       title: "Behind Closed Doors",
-      intro: "Think about the places you go in a normal week. If you started skipping the bus or asking someone else to get groceries, who would you stop seeing?",
+      intro: "Li et al. found that fear alone changed routines: older Bay Area Asian adults avoided transit, outdoor exercise, grocery trips, and visits with friends. Use the mirror and the before/after routine to sit with what those numbers mean in a week of someone’s life.",
       mirrorLabel: "The Reflection Mirror",
       mirrorPrompt: "If an older neighbor stopped going out because she felt unsafe, how would you notice? What could you do to help?",
       routineTitle: "How a Daily Routine Can Change",
@@ -75,7 +75,7 @@ window.MemorialI18n = {
     zone5: {
       kicker: "Zone 5 · Resistance & Elder Protection",
       title: "Protecting Our Grandmothers",
-      intro: "In Oakland, volunteers walked with older neighbors on errands. Other people helped by documenting harassment or asking for services in more languages.",
+      intro: "CBS News documented Compassion in Oakland’s volunteer escorts. Stop AAPI Hate gathered multilingual incident reports used throughout this exhibit. RAND urged sustained in-language community services after hate incidents.",
       learnMore: "Learn more ↗"
     },
     wall: {

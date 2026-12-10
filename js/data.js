@@ -11,7 +11,9 @@ window.MemorialData = {
         tl: "Page Act of 1875",
         vi: "Đạo luật Page 1875"
       },
-      summary: { en: "Enforcement of this federal immigration law sharply restricted the entry of Chinese women." },
+      summary: {
+        en: "The National Park Service describes the Page Act as the first restrictive federal immigration law focused on preventing immigration from China, Japan, and other parts of Asia. It barred forced labor, restricted certain convicted criminals, and prohibited the “importation” of women “for the purposes of prostitution,” giving officials power to decide if an Asian woman was being trafficked for “lewd or immoral purposes.”"
+      },
       quote: {
         en: "\"...the importation into the United States of women for the purposes of prostitution, is hereby forbidden...\"",
         yue: "「……特此禁止為賣淫目的而將女性輸入美利堅合眾國……」",
@@ -20,14 +22,18 @@ window.MemorialData = {
         vi: "\"...nghiêm cấm đưa phụ nữ vào Hoa Kỳ vì mục đích mại dâm...\""
       },
       citation: {
-        en: "Page Act of 1875, Ch. 141, 18 Stat. 477",
-        yue: "1875 年《佩奇法案》，第 141 章",
-        zh: "1875 年《佩奇法案》，第 141 章",
-        tl: "Page Act of 1875, Ch. 141, 18 Stat. 477",
-        vi: "Đạo luật Page 1875, Chương 141"
+        en: "Page Act of 1875, Ch. 141, 18 Stat. 477; National Park Service, “Anti-Asian Laws and Policies”",
+        yue: "1875 年《佩奇法案》；國家公園管理局",
+        zh: "1875 年《佩奇法案》；国家公园管理局",
+        tl: "Page Act of 1875; National Park Service",
+        vi: "Đạo luật Page 1875; National Park Service"
       },
-      mechanism: { en: "Officials questioned Chinese women about their character and relationships, making it harder for families to reunite." },
-      lineage: { en: "This exhibit connects that history of exclusion to later stereotypes about who belongs in the United States." }
+      mechanism: {
+        en: "Officials could interrogate Asian women about morality and purpose of travel, which the NPS notes made the law a tool to restrict Asian women’s entry."
+      },
+      lineage: {
+        en: "Pew Research Center later found that 78% of Asian adults report being treated as foreigners in some way—showing how suspicion about belonging outlasted the statute itself."
+      }
     },
     {
       id: "exclusion-act-1882",
@@ -40,7 +46,9 @@ window.MemorialData = {
         tl: "Chinese Exclusion Act of 1882",
         vi: "Đạo luật Bài trừ Người Hoa 1882"
       },
-      summary: { en: "The law suspended immigration by Chinese laborers and barred Chinese immigrants from naturalization." },
+      summary: {
+        en: "The National Archives calls the May 6, 1882, Chinese Exclusion Act the first significant U.S. law restricting immigration by race and class. It imposed a 10-year ban on Chinese laborers, required certificates for the few non-laborers allowed entry, and barred Chinese residents from naturalization."
+      },
       quote: {
         en: "\"...the coming of Chinese laborers to this country be, and the same is hereby, suspended... and hereafter no State court or court of the United States shall admit Chinese to citizenship.\"",
         yue: "「……特此暫停華工來美……且今後任何法院均不得准許華人入籍。」",
@@ -49,14 +57,18 @@ window.MemorialData = {
         vi: "\"...đình chỉ lao động người Hoa đến Mỹ... và không tòa án nào được công nhận người Hoa làm công dân.\""
       },
       citation: {
-        en: "Chinese Exclusion Act, Ch. 126, 22 Stat. 58 (May 6, 1882)",
-        yue: "1882 年《排華法案》，第 126 章",
-        zh: "1882 年《排华法案》，第 126 章",
-        tl: "Chinese Exclusion Act, Ch. 126, 22 Stat. 58",
-        vi: "Đạo luật Bài trừ Người Hoa, Chương 126"
+        en: "Chinese Exclusion Act, Ch. 126, 22 Stat. 58 (May 6, 1882); National Archives",
+        yue: "1882 年《排華法案》；國家檔案館",
+        zh: "1882 年《排华法案》；国家档案馆",
+        tl: "Chinese Exclusion Act; National Archives",
+        vi: "Đạo luật Bài trừ Người Hoa; National Archives"
       },
-      mechanism: { en: "The law restricted entry and imposed documentation requirements. Congress repealed Chinese exclusion in 1943." },
-      lineage: { en: "The timeline asks how official exclusion can reinforce the assumption that people of Asian descent are outsiders." }
+      mechanism: {
+        en: "Congress extended and tightened exclusion through the Geary Act and later laws. The Archives notes Congress repealed the exclusion acts in 1943, though a tiny quota remained."
+      },
+      lineage: {
+        en: "The NPS overview places Exclusion alongside later Asian exclusion statutes—showing a pattern of marking Asian immigrants as a threat to “good order.”"
+      }
     },
     {
       id: "angel-island-1910",
@@ -69,10 +81,16 @@ window.MemorialData = {
         tl: "Angel Island Immigration Station",
         vi: "Trại nhập cư Đảo Thiên Thần"
       },
-      summary: { en: "Some detained Chinese immigrants carved poetry into the walls of the immigration station in San Francisco Bay." },
-      citation: { en: "California State Parks, Immigration Station" },
-      mechanism: { en: "Immigrants faced detention and questioning while officials considered their applications." },
-      lineage: { en: "The preserved poetry records how people facing exclusion expressed themselves." }
+      summary: {
+        en: "California State Parks records that Angel Island’s Immigration Station opened in 1910 to process Chinese immigrants restricted by Exclusion. About 175,000 Chinese immigrants entered through the station over 30 years. Most were detained days to months; some up to two years. Detainees carved poetry into the wooden barracks walls that remain legible today."
+      },
+      citation: { en: "California State Parks, “Immigration Station”" },
+      mechanism: {
+        en: "Officials used isolation, medical exams, and long interrogations to enforce exclusion. Parks notes the station’s goal differed from Ellis Island: exclusion, not welcome."
+      },
+      lineage: {
+        en: "The preserved poems document how people facing exclusion recorded their experience—primary evidence of institutional detention."
+      }
     },
     {
       id: "eo-9066-1942",
@@ -85,7 +103,9 @@ window.MemorialData = {
         tl: "Executive Order 9066",
         vi: "Sắc lệnh Hành pháp 9066"
       },
-      summary: { en: "The order authorized military exclusion zones and led to the forced removal and incarceration of roughly 120,000 people of Japanese ancestry." },
+      summary: {
+        en: "Issued February 19, 1942, Executive Order 9066 authorized military exclusion zones. The National Archives states that about 122,000 people of Japanese ancestry were forcibly moved to assembly and relocation centers; nearly 70,000 were U.S. citizens. They faced no charges and could not appeal."
+      },
       quote: {
         en: "\"...I hereby authorize and direct the Secretary of War... to prescribe military areas... from which any or all persons may be excluded...\"",
         yue: "「……特此授權戰爭部長……劃定軍事區域……並可將任何人士排除……」",
@@ -94,21 +114,25 @@ window.MemorialData = {
         vi: "\"...ủy quyền Bộ trưởng Chiến tranh... thiết lập khu vực quân sự...\""
       },
       citation: {
-        en: "President Franklin D. Roosevelt, Executive Order 9066, February 19, 1942",
-        yue: "羅斯福總統，第 9066 號行政命令，1942 年 2 月 19 日",
-        zh: "罗斯福总统，第 9066 号行政命令，1942 年 2 月 19 日",
-        tl: "Pangulong FDR, Executive Order 9066, Pebrero 19, 1942",
-        vi: "Tổng thống FDR, Sắc lệnh 9066, 19 tháng 2, 1942"
+        en: "President Franklin D. Roosevelt, Executive Order 9066, February 19, 1942; National Archives",
+        yue: "羅斯福總統，第 9066 號行政命令；國家檔案館",
+        zh: "罗斯福总统，第 9066 号行政命令；国家档案馆",
+        tl: "Pangulong FDR, Executive Order 9066; National Archives",
+        vi: "Tổng thống FDR, Sắc lệnh 9066; National Archives"
       },
-      mechanism: { en: "Families lost homes, work, and freedom when the military removed them from West Coast communities." },
-      lineage: { en: "This history shows how suspicion during a national crisis can shape government decisions about entire communities." }
+      mechanism: {
+        en: "Families lost homes, property, and liberty. Property losses alone have been estimated in the billions of 1983 dollars, according to the Archives’ summary of later congressional investigation."
+      },
+      lineage: {
+        en: "The Archives frames EO 9066 as the product of wartime fear plus long-standing anti-Asian racism—parallel to later crises when Asian communities were again treated as threats."
+      }
     }
   ],
 
   reflectionThemes: [
-    { en: "Shopping for groceries", yue: "買餸", zh: "买菜", tl: "Pamimili", vi: "Đi chợ" },
-    { en: "Taking public transit", yue: "搭公共交通", zh: "乘坐公共交通", tl: "Pagsakay sa pampublikong sasakyan", vi: "Đi phương tiện công cộng" },
-    { en: "Visiting friends", yue: "探朋友", zh: "探望朋友", tl: "Pagbisita sa mga kaibigan", vi: "Thăm bạn bè" }
+    { en: "Grocery shopping (38% avoided)", yue: "買餸（38% 避免）", zh: "买菜（38% 避免）", tl: "Pamimili (38% umiwas)", vi: "Đi chợ (38% tránh)" },
+    { en: "Public transit (41% avoided)", yue: "公共交通（41% 避免）", zh: "公共交通（41% 避免）", tl: "Pampublikong sasakyan (41% umiwas)", vi: "Phương tiện công cộng (41% tránh)" },
+    { en: "Visiting friends (32% avoided)", yue: "探朋友（32% 避免）", zh: "探望朋友（32% 避免）", tl: "Pagbisita sa kaibigan (32% umiwas)", vi: "Thăm bạn (32% tránh)" }
   ],
 
   routines: {
@@ -116,31 +140,31 @@ window.MemorialData = {
       {
         key: "walk",
         text: {
-          en: "Morning walk around the block at 7 a.m.—greeting neighbors, collecting free papers, stretching near the park gate.",
-          yue: "朝早七點喺街坊散步——同鄰居打招呼、攞免費報紙、喺公園門口伸展。",
-          zh: "早上七点在街区散步——与邻居打招呼、取免费报纸、在公园门口伸展。",
-          tl: "Paglalakad tuwing 7 a.m.—pagbati sa kapitbahay at pag-eehersisyo sa parke.",
-          vi: "Đi bộ 7 giờ sáng quanh khu phố—chào hàng xóm, lấy báo miễn phí, giãn cơ ở cổng công viên."
+          en: "Morning walk or outdoor exercise near home—the kind of routine Li et al. later found many older Asian adults stopped because they feared hate incidents.",
+          yue: "朝早喺屋企附近散步或做運動——後來李等發現好多長者因恐懼而停止。",
+          zh: "早上在家附近散步或户外运动——李等后来发现许多长者因恐惧而停止。",
+          tl: "Paglalakad o ehersisyo sa labas malapit sa bahay—gaya ng routine na kalaunan iniiwasan dahil sa takot.",
+          vi: "Đi bộ hoặc tập ngoài trời gần nhà—kiểu thói quen sau này nhiều người cao tuổi tránh vì sợ."
         }
       },
       {
         key: "market",
         text: {
-          en: "Independent market trip for greens, fish, and herbs—chatting with shopkeepers in Cantonese or Vietnamese.",
-          yue: "自己去街市買菜、魚同香料——用廣東話或越南話同檔主傾偈。",
-          zh: "独自去市场买菜、鱼和香料——用粤语或越南语与摊主交谈。",
-          tl: "Sariling pamimili ng gulay at isda—pakikipag-usap sa mga tindera sa sariling wika.",
-          vi: "Tự đi chợ mua rau, cá và rau thơm—nói chuyện với chủ quán bằng tiếng mẹ đẻ."
+          en: "Independent grocery trips—38% of Bay Area older Asian adults in Li et al.’s survey later said they avoided grocery shopping out of fear.",
+          yue: "自己去買餸——李等調查中 38% 灣區長者後來話因為驚而唔敢去。",
+          zh: "独自买菜——李等调查中 38% 湾区长者后来因恐惧而避开买菜。",
+          tl: "Sariling pamimili—38% sa pag-aaral ni Li et al. ang umiwas dahil sa takot.",
+          vi: "Tự đi chợ—38% người cao tuổi Vùng Vịnh trong nghiên cứu Li et al. sau đó tránh vì sợ."
         }
       },
       {
         key: "social",
         text: {
-          en: "Afternoon tea or mahjong with friends; church, temple, or senior center visits without fear.",
-          yue: "下晝同朋友飲茶或者打麻雀；去聖堂、廟宇或長者中心都唔使驚。",
-          zh: "下午与朋友饮茶或打麻将；去教堂、庙宇或长者中心无需恐惧。",
-          tl: "Hapon na tsaa o mahjong; pagbisita sa simbahan o senior center nang walang takot.",
-          vi: "Buổi chiều uống trà hoặc đánh bài với bạn; đến nhà thờ, chùa hoặc trung tâm người cao tuổi không sợ."
+          en: "Visiting friends, family, or community spaces without planning around fear—32% later avoided socializing for the same reason.",
+          yue: "探朋友同社區——後來有 32% 因為驚而減少社交。",
+          zh: "探望朋友与社区——后来有 32% 因恐惧而减少社交。",
+          tl: "Pagbisita sa kaibigan at komunidad—32% ang umiwas kalaunan dahil sa takot.",
+          vi: "Thăm bạn bè và cộng đồng—32% sau đó tránh giao lưu vì sợ."
         }
       }
     ],
@@ -148,31 +172,31 @@ window.MemorialData = {
       {
         key: "walk",
         text: {
-          en: "Walks cancelled or shortened to the building lobby. Curtains stay drawn; the park gate becomes a memory.",
-          yue: "晨運取消或者縮短到大廈大堂。窗簾成日拉住；公園門口變成回憶。",
-          zh: "晨练取消或缩短到楼道大厅。窗帘常年拉上；公园门口变成回忆。",
-          tl: "Kinansela o pinaikli ang paglalakad hanggang lobby. Laging nakasara ang kurtina.",
-          vi: "Buổi đi bộ bị hủy hoặc chỉ ra sảnh. Rèm cửa luôn kéo kín; cổng công viên chỉ còn là kỷ niệm."
+          en: "Outdoor exercise cut back or cancelled. In Li et al., 40% of older Asian adults avoided exercising outside because they feared becoming victims of hate.",
+          yue: "戶外運動減少或取消。李等發現 40% 長者避免喺外面做運動。",
+          zh: "户外运动减少或取消。李等发现 40% 长者避免在外面运动。",
+          tl: "Bawasan o kanselahin ang ehersisyo sa labas. 40% ang umiwas ayon kay Li et al.",
+          vi: "Giảm hoặc hủy tập ngoài trời. 40% tránh theo Li et al."
         }
       },
       {
         key: "market",
         text: {
-          en: "Relies on adult children for groceries—or waits for volunteer escorts. Avoids jewelry and goes out only in midday groups.",
-          yue: "靠仔女買餸——或者等義工護送。唔戴飾物，只敢喺中午結伴出門。",
-          zh: "依赖子女买菜——或等待义工护送。不戴首饰，只敢在中午结伴出门。",
-          tl: "Umaasa sa anak o boluntaryo. Iniiwasan ang alahas; lumalabas lamang nang sama-sama.",
-          vi: "Phụ thuộc con cái mua đồ—hoặc chờ tình nguyện viên. Không đeo trang sức, chỉ ra ngoài theo nhóm buổi trưa."
+          en: "Grocery trips delayed, delegated, or timed carefully. Li et al. recorded 38% avoiding grocery shopping and 41% avoiding public transit out of fear.",
+          yue: "買餸延遲、交俾人或者小心揀時間。李等記錄 38% 避免買餸、41% 避免搭公共交通。",
+          zh: "买菜推迟、托人代办或谨慎选时。李等记录 38% 避免买菜、41% 避免公共交通。",
+          tl: "Naantala o ipinasa ang pamimili. 38% umiwas sa grocery; 41% sa transit (Li et al.).",
+          vi: "Hoãn hoặc nhờ người mua đồ. 38% tránh đi chợ; 41% tránh xe buýt (Li et al.)."
         }
       },
       {
         key: "social",
         text: {
-          en: "Senior centers closed or sparse; phone calls replace mahjong. Isolation deepens depression and delays medical care.",
-          yue: "長者中心關閉或者好少人；電話取代麻雀。孤立加深抑鬱，延誤就醫。",
-          zh: "长者中心关闭或冷清；电话取代麻将。孤立加深抑郁，耽误就医。",
-          tl: "Sarado ang senior center; tawag na lang sa telepono. Lumalala ang pag-iisa at naantala ang gamutan.",
-          vi: "Trung tâm đóng cửa hoặc vắng; điện thoại thay cho họp mặt. Cô lập làm nặng thêm trầm cảm và chậm khám bệnh."
+          en: "Fewer visits and more isolation. One Vietnamese immigrant participant wrote that she no longer goes out and has “lost the joy of old age,” waiting on the sofa for her children.",
+          yue: "探訪減少、孤立加深。一位越南移民參加者寫佢唔再出門，「失去咗晚年嘅快樂」。",
+          zh: "探访减少、孤立加深。一位越南移民参与者写道她不再出门，“失去了晚年的快乐”。",
+          tl: "Mas kaunting bisita. Isang kalahok: hindi na lumalabas at nawala ang saya ng pagtanda.",
+          vi: "Ít thăm hỏi hơn. Một người tham gia viết rằng bà không còn ra ngoài và “mất niềm vui tuổi già.”"
         }
       }
     ]
@@ -182,56 +206,56 @@ window.MemorialData = {
     {
       id: "escorts",
       title: {
-        en: "Oakland & SF Chinatown Elder Escort Patrols",
-        yue: "屋崙及三藩市華埠長者護送巡邏",
-        zh: "奥克兰及旧金山华埠长者护送巡逻",
-        tl: "Elder Escort Patrols sa Oakland at SF Chinatown",
-        vi: "Đội hộ tống người cao tuổi Chinatown Oakland & SF"
+        en: "Compassion in Oakland elder escorts",
+        yue: "Compassion in Oakland 長者護送",
+        zh: "Compassion in Oakland 长者护送",
+        tl: "Compassion in Oakland elder escorts",
+        vi: "Đội hộ tống Compassion in Oakland"
       },
       desc: {
-        en: "Youth and community volunteers walk grandmothers safely to banks, markets, and transit—turning accompaniment into everyday protection in plain sight.",
-        yue: "青年同社區義工護送祖母去銀行、街市同車站——將陪伴變成光天化日之下嘅日常守護。",
-        zh: "青年与社区义工护送祖母去银行、市场与车站——将陪伴变成光天化日之下的日常守护。",
-        tl: "Mga boluntaryo ang sumasama sa mga lola papunta sa bangko, palengke, at tren.",
-        vi: "Thanh niên và tình nguyện viên đi cùng các bà đến ngân hàng, chợ và nhà ga."
+        en: "CBS News reported that Jess Owyoung, Jacob Azevedo, and co-founders launched Compassion in Oakland in February 2021 after attacks on Asian elders. Within days nearly 300 people signed up; more than 700 volunteers later offered to chaperone seniors on walks and errands, help with police reports, and provide translation.",
+        yue: "CBS 報道 2021 年 2 月成立 Compassion in Oakland，其後超過 700 名義工護送長者、協助報案同翻譯。",
+        zh: "CBS 报道 2021 年 2 月成立 Compassion in Oakland，其后超过 700 名义工护送长者、协助报案与翻译。",
+        tl: "Ayon sa CBS, mahigit 700 boluntaryo ang sumama sa mga senior sa Oakland.",
+        vi: "Theo CBS, hơn 700 tình nguyện viên hộ tống người cao tuổi ở Oakland."
       },
-      url: "https://compassioninoakland.org/"
+      url: "https://www.cbsnews.com/news/asian-american-seniors-california-volunteers-escort/"
     },
     {
       id: "stop-aapi",
       title: {
-        en: "Stop AAPI Hate Reporting & Advocacy",
-        yue: "Stop AAPI Hate 舉報與倡議",
-        zh: "Stop AAPI Hate 举报与倡议",
-        tl: "Stop AAPI Hate Pag-uulat at Adbokasiya",
-        vi: "Stop AAPI Hate Báo cáo & Vận động"
+        en: "Stop AAPI Hate reporting",
+        yue: "Stop AAPI Hate 舉報",
+        zh: "Stop AAPI Hate 举报",
+        tl: "Stop AAPI Hate reporting",
+        vi: "Báo cáo Stop AAPI Hate"
       },
       desc: {
-        en: "A multilingual reporting center documenting anti-Asian harassment, publishing national data, and pushing policy for elder safety and language access.",
-        yue: "多語言舉報中心，記錄反亞裔騷擾、發布全國數據，並推動護老同語言無障礙政策。",
-        zh: "多语种举报中心，记录反亚裔骚扰、发布全国数据，并推动护老与语言无障碍政策。",
-        tl: "Multilingual na sentro ng pag-uulat at adbokasiya para sa kaligtasan ng komunidad.",
-        vi: "Trung tâm báo cáo đa ngôn ngữ, công bố dữ liệu quốc gia và vận động chính sách an toàn."
+        en: "From March 2020 to December 2021 the coalition received 10,905 hate-incident reports, including 824 involving elders 60 and older. The elder report shows physical assault was a larger share of elder cases than of younger adults’ cases and urges community and policy support for isolated seniors.",
+        yue: "2020 年 3 月至 2021 年 12 月收到 10,905 宗報告，當中 824 宗涉及 60 歲或以上長者。",
+        zh: "2020 年 3 月至 2021 年 12 月收到 10,905 份报告，其中 824 份涉及 60 岁或以上长者。",
+        tl: "10,905 ulat mula Marso 2020–Disyembre 2021; 824 tungkol sa elders 60+.",
+        vi: "10.905 báo cáo từ 3/2020–12/2021; 824 liên quan người từ 60 tuổi."
       },
-      url: "https://stopaapihate.org/"
+      url: "https://stopaapihate.org/2022/05/24/elder-report-2022/"
     },
     {
-      id: "solidarity",
+      id: "rand-services",
       title: {
-        en: "Cross-Racial Solidarity & Mutual Aid",
-        yue: "跨族裔團結與互助",
-        zh: "跨族裔团结与互助",
-        tl: "Cross-Racial Solidarity at Mutual Aid",
-        vi: "Đoàn kết liên sắc tộc & Tương trợ"
+        en: "In-language services after hate",
+        yue: "仇恨事件後嘅語言服務",
+        zh: "仇恨事件后的语言服务",
+        tl: "Mga serbisyo sa sariling wika pagkatapos ng hate",
+        vi: "Dịch vụ ngôn ngữ mẹ đẻ sau sự cố thù hận"
       },
       desc: {
-        en: "Rallies, candlelight vigils, and meal/grocery deliveries uniting Asian, Black, Latine, and Indigenous neighbors around elder care and non-carceral safety.",
-        yue: "遊行、燭光集會同送餐送菜，凝聚亞裔、非裔、拉丁裔及原住民鄰里共同護老。",
-        zh: "游行、烛光集会与送餐送菜，凝聚亚裔、非裔、拉丁裔及原住民邻里共同护老。",
-        tl: "Mga martsa, vigil, at paghatid ng pagkain na nagkakaisa ng iba't ibang komunidad.",
-        vi: "Tuần hành, thắp nến và giao thực phẩm đoàn kết các cộng đồng bảo vệ người cao tuổi."
+        en: "RAND’s Los Angeles County study found language barriers, transportation, stigma, and low awareness blocked older Chinese adults from mental-health and hate-victim services. Authors recommend continuous funding for ethnic community organizations, in-language support, and coordinated “service homes.”",
+        yue: "RAND 發現語言、交通同污名阻礙長者求助，建議持續資助族裔社區組織同多語言服務。",
+        zh: "RAND 发现语言、交通与污名阻碍长者求助，建议持续资助族裔社区组织与多语言服务。",
+        tl: "Ayon sa RAND, kailangan ang tuloy-tuloy na in-language na serbisyo.",
+        vi: "RAND khuyến nghị tài trợ bền vững cho dịch vụ đa ngôn ngữ."
       },
-      url: "https://www.asianamericancivilrights.org/"
+      url: "https://www.rand.org/pubs/research_reports/RRA3422-1.html"
     }
   ],
 

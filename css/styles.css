@@ -375,11 +375,20 @@ html[data-high-contrast="true"] a {
     grid-template-columns: 1fr 1fr;
   }
 
+  #zone-2 .account-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 900px) {
+  #zone-2 .account-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
   #zone-2 .container,
   #zone-3 .container,
   #zone-5 .container,
-  #pledge-wall .container,
-  #curator .container {
+  #pledge-wall .container {
     max-width: var(--measure-wide);
   }
 }
@@ -403,8 +412,7 @@ html[data-high-contrast="true"] a {
 .account-grid a,
 .stat-card a,
 .voice-panel a,
-.research-note a,
-.curator-copy a {
+.research-note a {
   color: var(--accent);
 }
 
@@ -972,38 +980,6 @@ html[data-high-contrast="true"] a {
   text-decoration: underline;
 }
 
-/* Curator */
-.curator-heading {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 0.75rem;
-  margin-bottom: 1rem;
-}
-
-.curator-subtitle {
-  margin: 0.25rem 0 0;
-  color: var(--muted);
-}
-
-.curator-copy p {
-  margin: 0 0 1rem;
-  color: var(--muted);
-  max-width: 42rem;
-}
-
-.theme-list {
-  margin: 0 0 1rem;
-  padding-left: 1.2rem;
-  color: var(--muted);
-  max-width: 42rem;
-}
-
-.theme-list li {
-  margin-bottom: 0.35rem;
-}
-
 /* Footer / works cited */
 .site-footer {
   background: var(--bg-alt);
@@ -1083,31 +1059,11 @@ html[data-high-contrast="true"] a {
   }
 }
 
-/* Class print requirements for curator statement + works cited */
 @media print {
   .site-header,
   .hero-actions,
-  .hero-reading,
-  .timeline-controls,
-  .timeline-track-wrap,
-  .archival-reader,
-  .account-grid,
-  .stat-row,
-  .voice-panel,
-  .mirror-stage,
-  .routine-panel,
-  .resistance-grid,
   .pledge-form,
-  .wall-feed-column,
-  #zone-1,
-  #zone-2,
-  #zone-3,
-  #zone-4,
-  #zone-5,
-  #pledge-wall,
-  #hero,
-  .footer-links,
-  #print-curator {
+  .wall-delete-btn {
     display: none !important;
   }
 
@@ -1115,41 +1071,19 @@ html[data-high-contrast="true"] a {
     padding-top: 0;
     background: #fff;
     color: #000;
-    font-family: "Times New Roman", Times, serif;
-    font-size: 12pt;
-    line-height: 2;
   }
 
-  .container {
-    max-width: none;
-    padding: 0;
-    margin: 0;
-  }
-
-  #curator,
-  .site-footer {
-    display: block !important;
+  .memorial-zone,
+  .site-footer,
+  .wall-card,
+  .resource-card,
+  .stat-card {
     background: #fff;
-    border: 0;
-    padding: 0;
-    margin: 0 0 1in;
-  }
-
-  .curator-copy p,
-  .theme-list,
-  .works-cited-list,
-  .footer-note,
-  .footer-title {
     color: #000;
-    max-width: none;
+    border-color: #000;
   }
 
   .works-cited-list a {
     color: #000;
-    text-decoration: none;
-  }
-
-  @page {
-    margin: 1in;
   }
 }

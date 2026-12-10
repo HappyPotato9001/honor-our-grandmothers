@@ -447,11 +447,6 @@
   }
 
   function bindEvents() {
-    const printButton = document.getElementById("print-curator");
-    if (printButton) {
-      printButton.hidden = false;
-      printButton.addEventListener("click", () => window.print());
-    }
     document.getElementById("font-decrease")?.addEventListener("click", () => {
       if (state.fontScaleIndex > 0) {
         state.fontScaleIndex -= 1;

@@ -6,7 +6,7 @@ A responsive, senior-accessible single-page digital memorial for **GitHub Pages*
 
 ## Preview
 
-Open `index.html` in a browser. The project needs no build step. The curator statement has a print button that prints the statement followed by Works Cited.
+Open `index.html` in a browser. The project needs no build step.
 
 ## GitHub Pages
 
@@ -18,7 +18,7 @@ After Pages is enabled: `https://happypotato9001.github.io/honor-our-grandmother
 - Interactive tribute candle counter
 - Five memorial zones covering historical roots, scapegoating and language access, research and documented accounts, reflection, and community action
 - Browser-local candle count and pledge wall
-- Curator statement and linked Works Cited in English. Some revised exhibit text also uses English while the interface retains the existing language options.
+- Linked Works Cited in English. Some revised exhibit text also uses English while the interface retains the existing language options.
 
 ## Deploy
 
@@ -26,7 +26,7 @@ Push to `main`, then set GitHub Pages source to **Deploy from a branch** → `ma
 
 ## Part 2 and source review
 
-The website is the digital mock-up. The curator statement explains the historical context, the visual choices, what each component means, and what choices visitors and institutions can make. The class directions list December 10–11, 2026, at the start of class for Part 2. They also call for submitting written work in the provided Google Doc. The print layout uses 12-point Times New Roman, double spacing, and one-inch margins.
+The website is the digital mock-up. The class directions list December 10–11, 2026, at the start of class for Part 2. They also call for submitting written work (including the curator statement) in the provided Google Doc.
 
 The research notes list 13 sources for the three-person group. The minimum of 10 sources, including at least one primary source, belongs to the Part 1 research requirement. The website links to primary laws, original surveys and research reports, and local reporting. Angel Island, the National Japanese American Memorial, and the Justice for Vicha memorial projects are useful comparisons for the Part 1 rationale.
 
