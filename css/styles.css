@@ -465,12 +465,22 @@ html[data-high-contrast="true"] a {
 .timeline-card {
   flex: 0 0 min(85vw, 16rem);
   scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
   text-align: left;
+}
+
+.timeline-card-select {
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 0;
   border: 0;
   background: transparent;
   color: inherit;
   font: inherit;
-  padding: 0;
+  text-align: left;
   cursor: pointer;
 }
 
@@ -488,19 +498,45 @@ html[data-high-contrast="true"] a {
 }
 
 .timeline-card-summary {
-  margin: 0 0 0.45rem;
+  margin: 0;
   color: var(--muted);
   font-size: 0.92rem;
 }
 
 .timeline-card-cta {
+  align-self: flex-start;
   color: var(--accent);
   font-size: 0.85rem;
   font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.timeline-card-cta:hover {
+  color: var(--text);
 }
 
 .timeline-card.is-selected .timeline-year,
 .timeline-card.is-selected .timeline-card-title {
+  color: var(--accent);
+}
+
+.reader-top-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.45rem;
+  max-width: 16rem;
+}
+
+.reader-open-source {
+  text-decoration: none;
+}
+
+.reader-citation {
+  text-align: right;
+  text-decoration: underline;
+  text-underline-offset: 0.12em;
   color: var(--accent);
 }
 

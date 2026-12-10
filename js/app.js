@@ -167,11 +167,19 @@
       tab.addEventListener("click", () => selectTimelineItem(item.id, true));
       stepper.appendChild(tab);
 
-      const card = document.createElement("button");
-      card.type = "button";
+      const card = document.createElement("article");
       card.className = `timeline-card${isSelected ? " is-selected" : ""}`;
-      card.setAttribute("aria-pressed", String(isSelected));
       card.dataset.timelineId = item.id;
+      card.setAttribute("aria-current", isSelected ? "true" : "false");
+
+      const selectBtn = document.createElement("button");
+      selectBtn.type = "button";
+      selectBtn.className = "timeline-card-select";
+      selectBtn.setAttribute("aria-pressed", String(isSelected));
+      selectBtn.setAttribute(
+        "aria-label",
+        `${localized(item.title)} (${item.year})`
+      );
 
       const yearSpan = document.createElement("span");
       yearSpan.className = "timeline-year";
@@ -186,12 +194,27 @@
       summaryP.textContent = localized(item.summary);
       if (!item.summary[state.lang]) summaryP.lang = "en";
 
-      const ctaSpan = document.createElement("span");
-      ctaSpan.className = "timeline-card-cta";
-      ctaSpan.textContent = getI18n("zone1.readSource");
+      selectBtn.append(yearSpan, titleH3, summaryP);
+      selectBtn.addEventListener("click", () => {
+        selectTimelineItem(item.id, false);
+        const readerEl = document.getElementById("primary-source-reader");
+        if (readerEl) {
+          readerEl.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        }
+      });
 
-      card.append(yearSpan, titleH3, summaryP, ctaSpan);
-      card.addEventListener("click", () => selectTimelineItem(item.id, false));
+      const sourceLink = document.createElement("a");
+      sourceLink.className = "timeline-card-cta";
+      sourceLink.href = item.source;
+      sourceLink.target = "_blank";
+      sourceLink.rel = "noopener noreferrer";
+      sourceLink.textContent = getI18n("zone1.readSource");
+      sourceLink.addEventListener("click", (event) => {
+        event.stopPropagation();
+        selectTimelineItem(item.id, false);
+      });
+
+      card.append(selectBtn, sourceLink);
       track.appendChild(card);
 
       if (isSelected) {
@@ -218,8 +241,21 @@
     const rCitation = document.createElement("a");
     rCitation.href = active.source;
     rCitation.className = "reader-citation";
+    rCitation.target = "_blank";
+    rCitation.rel = "noopener noreferrer";
     rCitation.textContent = localized(active.citation);
-    top.append(topLeft, rCitation);
+
+    const openSource = document.createElement("a");
+    openSource.href = active.source;
+    openSource.className = "btn btn-ghost btn-sm reader-open-source";
+    openSource.target = "_blank";
+    openSource.rel = "noopener noreferrer";
+    openSource.textContent = getI18n("zone1.readSource");
+
+    const topRight = document.createElement("div");
+    topRight.className = "reader-top-actions";
+    topRight.append(rCitation, openSource);
+    top.append(topLeft, topRight);
 
     const grid = document.createElement("div");
     grid.className = "reader-grid";
