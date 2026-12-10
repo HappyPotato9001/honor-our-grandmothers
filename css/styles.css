@@ -533,13 +533,6 @@ html[data-high-contrast="true"] a {
   text-decoration: none;
 }
 
-.reader-citation {
-  text-align: right;
-  text-decoration: underline;
-  text-underline-offset: 0.12em;
-  color: var(--accent);
-}
-
 .archival-reader {
   padding-top: 1rem;
   border-top: 1px solid var(--line);
@@ -566,9 +559,12 @@ html[data-high-contrast="true"] a {
 }
 
 .reader-citation {
-  color: var(--faint);
+  color: var(--accent);
   font-size: 0.8rem;
   max-width: 16rem;
+  text-align: right;
+  text-decoration: underline;
+  text-underline-offset: 0.12em;
 }
 
 .reader-grid {
