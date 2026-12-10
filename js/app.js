@@ -18,7 +18,6 @@
     fontScaleIndex: 1,
     highContrast: false,
     activeTimelineId: "page-act-1875",
-    expandedTestimonyId: null,
     routineMode: "before",
     wallFilter: "all",
     userWallEntries: [],
@@ -185,6 +184,7 @@
       const summaryP = document.createElement("p");
       summaryP.className = "timeline-card-summary";
       summaryP.textContent = localized(item.summary);
+      if (!item.summary[state.lang]) summaryP.lang = "en";
 
       const ctaSpan = document.createElement("span");
       ctaSpan.className = "timeline-card-cta";
@@ -215,7 +215,8 @@
     rTitle.className = "reader-title";
     rTitle.textContent = localized(active.title);
     topLeft.append(rYear, rTitle);
-    const rCitation = document.createElement("span");
+    const rCitation = document.createElement("a");
+    rCitation.href = active.source;
     rCitation.className = "reader-citation";
     rCitation.textContent = localized(active.citation);
     top.append(topLeft, rCitation);
@@ -223,22 +224,18 @@
     const grid = document.createElement("div");
     grid.className = "reader-grid";
 
-    const quoteBox = document.createElement("blockquote");
+    const quoteBox = document.createElement(active.quote ? "blockquote" : "div");
     quoteBox.className = "primary-quote-box";
-    if (active.poemOriginal) {
-      const poemP = document.createElement("p");
-      poemP.className = "poem-original";
-      poemP.setAttribute("lang", "zh-Hant");
-      poemP.textContent = active.poemOriginal;
-      quoteBox.appendChild(poemP);
-    }
     const qText = document.createElement("p");
     qText.className = "quote-text";
-    qText.textContent = localized(active.quote);
+    const passage = active.quote || active.summary;
+    qText.textContent = localized(passage);
+    if (!passage[state.lang]) qText.lang = "en";
     const qSrc = document.createElement("footer");
     qSrc.className = "quote-source";
     qSrc.textContent = `${getI18n("zone1.quoteLabel")} — ${localized(active.citation)}`;
-    quoteBox.append(qText, qSrc);
+    quoteBox.appendChild(qText);
+    if (active.quote) quoteBox.appendChild(qSrc);
 
     const analysis = document.createElement("div");
     analysis.className = "reader-analysis";
@@ -248,6 +245,7 @@
     mechH4.textContent = getI18n("zone1.mechanismLabel");
     const mechP = document.createElement("p");
     mechP.textContent = localized(active.mechanism);
+    if (!active.mechanism[state.lang]) mechP.lang = "en";
     mechBlock.append(mechH4, mechP);
     const linBlock = document.createElement("div");
     linBlock.className = "analysis-block analysis-block--lineage";
@@ -255,6 +253,7 @@
     linH4.textContent = getI18n("zone1.lineageLabel");
     const linP = document.createElement("p");
     linP.textContent = localized(active.lineage);
+    if (!active.lineage[state.lang]) linP.lang = "en";
     linBlock.append(linH4, linP);
     analysis.append(mechBlock, linBlock);
 
@@ -271,124 +270,20 @@
     }
   }
 
-  /* Zone 2 */
-  function renderZone2() {
-    const matrix = document.getElementById("comparison-matrix");
-    if (!matrix) return;
-    matrix.textContent = "";
-    const data = window.MemorialData.scapegoating;
-
-    ["left", "right"].forEach((side) => {
-      const col = data[side];
-      const article = document.createElement("article");
-      article.className = `matrix-col matrix-col--${side}`;
-
-      const badge = document.createElement("span");
-      badge.className = side === "left" ? "alert-badge" : "alert-badge alert-badge--amber";
-      badge.textContent = getI18n(col.badgeKey);
-
-      const h3 = document.createElement("h3");
-      h3.className = "panel-title";
-      h3.textContent = getI18n(col.titleKey);
-
-      article.append(badge, h3);
-
-      col.items.forEach((item) => {
-        const block = document.createElement("div");
-        block.className = "matrix-item";
-        const era = document.createElement("span");
-        era.className = "matrix-era";
-        era.textContent = localized(item.era);
-        const p = document.createElement("p");
-        p.textContent = localized(item.text);
-        block.append(era, p);
-        article.appendChild(block);
-      });
-
-      matrix.appendChild(article);
-    });
-  }
-
-  /* Zone 3 */
-  function renderZone3() {
-    const statsEl = document.getElementById("stat-cards");
-    const gridEl = document.getElementById("testimonies-grid");
-    if (!statsEl || !gridEl) return;
-
-    statsEl.textContent = "";
-    window.MemorialData.stats.forEach((stat) => {
-      const card = document.createElement("article");
-      card.className = `stat-card stat-card--${stat.accent}`;
-      const value = document.createElement("div");
-      value.className = "stat-value";
-      value.textContent = stat.value;
-      const label = document.createElement("p");
-      label.className = "stat-label";
-      label.textContent = localized(stat.label);
-      card.append(value, label);
-      statsEl.appendChild(card);
-    });
-
-    const note = document.createElement("p");
-    note.className = "viz-source-note sm:col-span-3";
-    note.textContent = getI18n("zone3.sourceNote");
-    statsEl.appendChild(note);
-
-    gridEl.textContent = "";
-    window.MemorialData.testimonies.forEach((t) => {
-      const expanded = state.expandedTestimonyId === t.id;
-      const card = document.createElement("button");
-      card.type = "button";
-      card.className = `testimony-card${expanded ? " is-expanded" : ""}`;
-      card.setAttribute("aria-expanded", String(expanded));
-
-      const place = document.createElement("span");
-      place.className = "testimony-place";
-      place.textContent = localized(t.place);
-
-      const speaker = document.createElement("span");
-      speaker.className = "testimony-speaker";
-      speaker.textContent = localized(t.speaker);
-
-      const quote = document.createElement("blockquote");
-      quote.className = "testimony-quote";
-      quote.textContent = localized(t.quote);
-
-      const hint = document.createElement("span");
-      hint.className = "testimony-hint";
-      hint.textContent = expanded ? getI18n("zone3.clickToCollapse") : getI18n("zone3.clickToExpand");
-
-      card.append(place, speaker, quote);
-      if (expanded) {
-        const ctx = document.createElement("p");
-        ctx.className = "testimony-context";
-        ctx.textContent = localized(t.context);
-        card.appendChild(ctx);
-      }
-      card.appendChild(hint);
-
-      card.addEventListener("click", () => {
-        state.expandedTestimonyId = expanded ? null : t.id;
-        renderZone3();
-      });
-      gridEl.appendChild(card);
-    });
-  }
-
   /* Zone 4 */
   function renderZone4() {
-    const headlinesEl = document.getElementById("mirror-headlines");
+    const themesEl = document.getElementById("mirror-headlines");
     const routineEl = document.getElementById("routine-content");
     const beforeBtn = document.getElementById("routine-before");
     const afterBtn = document.getElementById("routine-after");
-    if (!headlinesEl || !routineEl) return;
+    if (!themesEl || !routineEl) return;
 
-    headlinesEl.textContent = "";
-    window.MemorialData.headlines.forEach((h) => {
+    themesEl.textContent = "";
+    window.MemorialData.reflectionThemes.forEach((theme) => {
       const chip = document.createElement("span");
       chip.className = "headline-chip";
-      chip.textContent = localized(h);
-      headlinesEl.appendChild(chip);
+      chip.textContent = localized(theme);
+      themesEl.appendChild(chip);
     });
 
     const isBefore = state.routineMode === "before";
@@ -546,14 +441,17 @@
     applyAccessibilityState();
     applyStaticTranslations();
     renderZone1();
-    renderZone2();
-    renderZone3();
     renderZone4();
     renderZone5();
     renderPledgeWall();
   }
 
   function bindEvents() {
+    const printButton = document.getElementById("print-curator");
+    if (printButton) {
+      printButton.hidden = false;
+      printButton.addEventListener("click", () => window.print());
+    }
     document.getElementById("font-decrease")?.addEventListener("click", () => {
       if (state.fontScaleIndex > 0) {
         state.fontScaleIndex -= 1;

@@ -32,14 +32,14 @@ window.MemorialI18n = {
       eyebrow: "Digital Memorial & Intersectional Archive",
       title: "In Plain Sight",
       subtitle: "A Memorial to Elderly Asian Women Targeted During COVID-19: Intersectional Memory, Elder Protection, and Solidarity",
-      lead: "During COVID-19, race, gender, and age converged to make elderly Asian American women uniquely vulnerable. Daytime street assaults happened in plain sight; verbal harassment followed them on buses and sidewalks; and many retreated into homebound isolation when neighbors and systems failed to protect them.",
+      lead: "What happens when a trip to the grocery store starts to feel unsafe? This memorial looks at how anti-Asian hate during COVID-19 changed everyday life for older Asian women and how neighbors stepped in to help.",
       ctaArchive: "Enter the Memorial",
       ctaCandle: "Light a Tribute Candle"
     },
     zone1: {
       kicker: "Zone 1 · Historical Roots",
       title: "From the Page Act to Perpetual Foreigners",
-      intro: "Anti-Asian elder vulnerability did not begin in 2020. Exclusion laws and detention systems framed Asian women as suspect outsiders and denied families rooted belonging for generations.",
+      intro: "Long before COVID-19, U.S. laws made it harder for some Asian immigrants to enter the country and reunite with family. Start with the Page Act of 1875 to see how those laws worked.",
       stepperLabel: "Historical milestones",
       prev: "← Previous",
       next: "Next →",
@@ -51,32 +51,23 @@ window.MemorialI18n = {
     zone2: {
       kicker: "Zone 2 · Ideological & Institutional Oppression",
       title: "Scapegoating & Language-Access Barriers",
-      intro: "Pandemic rhetoric revived 19th-century disease tropes while municipal systems still failed to speak our grandmothers' languages—leaving elders unprotected in plain sight.",
-      leftTitle: "Ideological Scapegoating",
-      rightTitle: "Institutional Barriers",
-      leftBadge: "Yellow Peril Echoes",
-      rightBadge: "Language-Access Gaps"
+      intro: "Some Asian Americans were blamed for the spread of COVID-19. For some older adults, getting help meant finding someone who spoke their language or figuring out how to get to an appointment.",
     },
     zone3: {
       kicker: "Zone 3 · Interpersonal & Intersectional Harm",
       title: "Race, Gender, and Age on Urban Streets",
-      intro: "Stop AAPI Hate research and Bay Area street realities show how anti-Asian racism intersected with sexism and ageism—concentrating violence against women and elders in daylight, in plain sight.",
-      testimoniesTitle: "Elder & Family Testimony Cards",
-      testimoniesNote: "Anonymized composite testimonies reflecting documented experiences of Bay Area elders and families during 2020–2021.",
-      clickToExpand: "Click to expand",
-      clickToCollapse: "Click to collapse",
-      sourceNote: "Data synthesis from Stop AAPI Hate National Reports (March 2020 – December 2021 / 2020–2022 reporting waves)."
+      intro: "The studies below look at different groups. Read them alongside the accounts of older Asian women to see how race, age, and gender can shape someone’s experience.",
     },
     zone4: {
       kicker: "Zone 4 · Internalized Oppression & Reflection",
       title: "Behind Closed Doors",
-      intro: "When harassment happens in plain sight, the wound does not stop at the front door. Fear settles into silence, hyper-vigilance, and isolation inside the home.",
+      intro: "Think about the places you go in a normal week. If you started skipping the bus or asking someone else to get groceries, who would you stop seeing?",
       mirrorLabel: "The Reflection Mirror",
-      mirrorPrompt: "\"How did street harassment and fear of violence happening in plain sight force our grandmothers into isolation behind closed doors—and what responsibility do bystanders and communities share to end complicity?\"",
-      routineTitle: "Before vs. After COVID-19 Daily Routine",
-      routineToggleLabel: "Toggle before or after COVID-19 routine",
-      before: "Before",
-      after: "After",
+      mirrorPrompt: "If an older neighbor stopped going out because she felt unsafe, how would you notice? What could you do to help?",
+      routineTitle: "How a Daily Routine Can Change",
+      routineToggleLabel: "Compare imagined daily routines before and during the pandemic",
+      before: "Before the pandemic",
+      after: "During the pandemic",
       walk: "Morning Walk",
       market: "Market Visit",
       social: "Social Life"
@@ -84,14 +75,14 @@ window.MemorialI18n = {
     zone5: {
       kicker: "Zone 5 · Resistance & Elder Protection",
       title: "Protecting Our Grandmothers",
-      intro: "Our communities have never been passive. Across Oakland and San Francisco Chinatowns, neighbors walked beside elders, reported hate, and built cross-racial mutual aid.",
+      intro: "In Oakland, volunteers walked with older neighbors on errands. Other people helped by documenting harassment or asking for services in more languages.",
       learnMore: "Learn more ↗"
     },
     wall: {
       kicker: "Community Action & Remembrance",
       title: "Elder Protection & Solidarity Pledge Wall",
-      intro: "Honor a grandmother, pledge to walk with elders, or leave a message of solidarity. Your card appears instantly below and saves in your browser.",
-      formTitle: "Add Your Tribute or Pledge",
+      intro: "Leave a tribute or write down one thing you can do for an older neighbor. Your message stays in this browser.",
+      formTitle: "Save a Tribute or Pledge",
       nameLabel: "Name",
       namePlaceholder: "Anonymous Ally",
       cityLabel: "Neighborhood / City",
@@ -103,7 +94,7 @@ window.MemorialI18n = {
       messageLabel: "Message *",
       messagePlaceholder: "Honor a grandmother or pledge how you will show up for elders...",
       submitBtn: "Post to Pledge Wall",
-      feedTitle: "Live Community Wall",
+      feedTitle: "Pledges on This Browser",
       filterLabel: "Filter pledge wall",
       filterAll: "All",
       filterCandle: "Candles",
@@ -118,12 +109,6 @@ window.MemorialI18n = {
     footer: {
       title: "In Plain Sight: A Memorial to Elderly Asian Women Targeted During COVID-19",
       credit: "Ethnic Studies Final Project — Intersectional Memory, Elder Protection, and Solidarity. Built as a static, accessible digital archive for community education and GitHub Pages hosting.",
-      sourcesTitle: "Primary Historical & Research Sources",
-      source1: "Page Act of 1875 (Ch. 141, 18 Stat. 477)",
-      source2: "Chinese Exclusion Act of 1882 (Ch. 126, 22 Stat. 58)",
-      source3: "Executive Order 9066 (1942), National Archives",
-      source4: "Stop AAPI Hate National Reports (2020–2022)",
-      source5: "Ronald Takaki, A Different Mirror: A History of Multicultural America",
       backToTop: "↑ Back to Top",
       resources: "Elder Protection",
       pledge: "Pledge Wall"
@@ -183,20 +168,11 @@ window.MemorialI18n = {
       kicker: "第二展區 · 意識形態與制度壓迫",
       title: "代罪羔羊論述與語言無障礙缺口",
       intro: "疫情言論喚醒十九世紀嘅疾病污名，而市政系統仍然講唔到我哋祖母嘅語言——令長者喺光天化日之下無人守護。",
-      leftTitle: "意識形態代罪羔羊",
-      rightTitle: "制度障礙",
-      leftBadge: "黃禍論回聲",
-      rightBadge: "語言無障礙缺口"
     },
     zone3: {
       kicker: "第三展區 · 人際與交叉性傷害",
       title: "城市街頭上的種族、性別與年齡",
-      intro: "Stop AAPI Hate 研究同灣區街頭實況顯示，反亞裔種族歧視同性別歧視、年齡歧視交織——令女性同長者喺日間成為目標。",
-      testimoniesTitle: "長者與家庭見證卡",
-      testimoniesNote: "匿名綜合見證，反映 2020–2021 年灣區長者同家庭嘅經歷。",
-      clickToExpand: "點擊展開",
-      clickToCollapse: "點擊收起",
-      sourceNote: "數據綜合自 Stop AAPI Hate 全國報告（2020 年 3 月 – 2021 年 12 月／2020–2022）。"
+      intro: "Age, race, and gender can shape how people experience harassment and how they seek help. Read the research and accounts behind this memorial.",
     },
     zone4: {
       kicker: "第四展區 · 內化壓迫與反思",
@@ -234,7 +210,7 @@ window.MemorialI18n = {
       messageLabel: "留言 *",
       messagePlaceholder: "致敬祖母，或者寫下你點樣守護長者……",
       submitBtn: "張貼到承諾牆",
-      feedTitle: "即時社區牆",
+      feedTitle: "此瀏覽器的承諾",
       filterLabel: "篩選承諾牆",
       filterAll: "全部",
       filterCandle: "燭光",
@@ -249,12 +225,6 @@ window.MemorialI18n = {
     footer: {
       title: "光天化日之下：新冠期間針對亞裔年長女性的紀念館",
       credit: "族群研究期末專題——交叉記憶、長者保護與團結。為社區教育及 GitHub Pages 靜態託管而設。",
-      sourcesTitle: "主要歷史與研究來源",
-      source1: "1875 年《佩奇法案》",
-      source2: "1882 年《排華法案》",
-      source3: "1942 年第 9066 號行政命令",
-      source4: "Stop AAPI Hate 全國報告（2020–2022）",
-      source5: "Ronald Takaki，《一面不同的鏡子》",
       backToTop: "↑ 返回頂部",
       resources: "護老資源",
       pledge: "承諾牆"
@@ -314,20 +284,11 @@ window.MemorialI18n = {
       kicker: "第二展区 · 意识形态与制度压迫",
       title: "替罪羊叙事与语言无障碍缺口",
       intro: "疫情言论唤醒了十九世纪的疾病污名，而市政系统仍未能使用祖母们的语言——使长者在光天化日之下无人守护。",
-      leftTitle: "意识形态替罪羊",
-      rightTitle: "制度障碍",
-      leftBadge: "黄祸论回声",
-      rightBadge: "语言无障碍缺口"
     },
     zone3: {
       kicker: "第三展区 · 人际与交叉性伤害",
       title: "城市街头上的种族、性别与年龄",
-      intro: "Stop AAPI Hate 研究与湾区街头现实显示，反亚裔种族主义与性别歧视、年龄歧视交织——使女性与长者在白天成为目标。",
-      testimoniesTitle: "长者与家庭见证卡",
-      testimoniesNote: "匿名综合见证，反映 2020–2021 年湾区长者与家庭的经历。",
-      clickToExpand: "点击展开",
-      clickToCollapse: "点击收起",
-      sourceNote: "数据综合自 Stop AAPI Hate 全国报告（2020 年 3 月 – 2021 年 12 月／2020–2022）。"
+      intro: "Age, race, and gender can shape how people experience harassment and how they seek help. Read the research and accounts behind this memorial.",
     },
     zone4: {
       kicker: "第四展区 · 内化压迫与反思",
@@ -365,7 +326,7 @@ window.MemorialI18n = {
       messageLabel: "留言 *",
       messagePlaceholder: "致敬祖母，或写下您将如何守护长者……",
       submitBtn: "发布到承诺墙",
-      feedTitle: "实时社区墙",
+      feedTitle: "此浏览器上的承诺",
       filterLabel: "筛选承诺墙",
       filterAll: "全部",
       filterCandle: "烛光",
@@ -380,12 +341,6 @@ window.MemorialI18n = {
     footer: {
       title: "光天化日之下：新冠期间针对亚裔老年女性的纪念馆",
       credit: "族群研究期末专题——交叉记忆、长者保护与团结。为社区教育及 GitHub Pages 静态托管而建。",
-      sourcesTitle: "主要历史与研究来源",
-      source1: "1875 年《佩奇法案》",
-      source2: "1882 年《排华法案》",
-      source3: "1942 年第 9066 号行政命令",
-      source4: "Stop AAPI Hate 全国报告（2020–2022）",
-      source5: "Ronald Takaki，《一面不同的镜子》",
       backToTop: "↑ 返回顶部",
       resources: "护老资源",
       pledge: "承诺墙"
@@ -445,20 +400,11 @@ window.MemorialI18n = {
       kicker: "Sona 2 · Ideolohikal at Institusyonal na Pang-aapi",
       title: "Pagsisi at Hadlang sa Wika",
       intro: "Binuhay ng pandemya ang lumang stereotype ng sakit habang kulang pa rin ang serbisyo sa wika ng ating mga lola.",
-      leftTitle: "Ideolohikal na Pagsisi",
-      rightTitle: "Institusyonal na Hadlang",
-      leftBadge: "Alingawngaw ng Yellow Peril",
-      rightBadge: "Kakulangan sa Wika"
     },
     zone3: {
       kicker: "Sona 3 · Personal at Interseksyonal na Pinsala",
       title: "Lahi, Kasarian, at Edad sa Kalye",
-      intro: "Ipinapakita ng Stop AAPI Hate at Bay Area na nagsasanib ang rasismo, seksismo, at ageism laban sa kababaihan at nakatatanda sa liwanag ng araw.",
-      testimoniesTitle: "Mga Patotoo ng Nakatatanda at Pamilya",
-      testimoniesNote: "Hindi pinangalanang patotoo mula sa mga karanasan sa Bay Area noong 2020–2021.",
-      clickToExpand: "I-click upang palawakin",
-      clickToCollapse: "I-click upang isara",
-      sourceNote: "Mula sa Stop AAPI Hate National Reports (Marso 2020 – Disyembre 2021 / 2020–2022)."
+      intro: "Age, race, and gender can shape how people experience harassment and how they seek help. Read the research and accounts behind this memorial.",
     },
     zone4: {
       kicker: "Sona 4 · Panloob na Pasanin at Pagninilay",
@@ -496,7 +442,7 @@ window.MemorialI18n = {
       messageLabel: "Mensahe *",
       messagePlaceholder: "Parangalan ang isang lola o mangako ng tulong...",
       submitBtn: "Ipaskil sa Pader",
-      feedTitle: "Kasalukuyang Pader",
+      feedTitle: "Mga Pangako sa Browser na Ito",
       filterLabel: "Salain ang pader",
       filterAll: "Lahat",
       filterCandle: "Mga Kandila",
@@ -511,12 +457,6 @@ window.MemorialI18n = {
     footer: {
       title: "In Plain Sight: Memorial para sa Nakatatandang Kababaihang Asyano noong COVID-19",
       credit: "Ethnic Studies Final Project — Alaala, Proteksyon, at Pagkakaisa. Static archive para sa GitHub Pages.",
-      sourcesTitle: "Pangunahing Sanggunian",
-      source1: "Page Act of 1875",
-      source2: "Chinese Exclusion Act of 1882",
-      source3: "Executive Order 9066 (1942)",
-      source4: "Stop AAPI Hate National Reports (2020–2022)",
-      source5: "Ronald Takaki, A Different Mirror",
       backToTop: "↑ Bumalik sa Itaas",
       resources: "Proteksyon",
       pledge: "Pader ng Pangako"
@@ -576,20 +516,11 @@ window.MemorialI18n = {
       kicker: "Phân khu 2 · Áp bức tư tưởng & thể chế",
       title: "Đổ lỗi & Rào cản ngôn ngữ",
       intro: "Luận điệu đại dịch đánh thức định kiến bệnh dịch thế kỷ 19 trong khi hệ thống đô thị vẫn không nói được ngôn ngữ của các bà.",
-      leftTitle: "Đổ lỗi tư tưởng",
-      rightTitle: "Rào cản thể chế",
-      leftBadge: "Tiếng vọng Yellow Peril",
-      rightBadge: "Khoảng trống ngôn ngữ"
     },
     zone3: {
       kicker: "Phân khu 3 · Tổn hại liên nhân & liên tầng",
       title: "Chủng tộc, Giới tính và Tuổi tác trên đường phố",
-      intro: "Nghiên cứu Stop AAPI Hate và thực tế Vùng Vịnh cho thấy phân biệt chủng tộc giao thoa với kỳ thị giới và tuổi—nhắm vào phụ nữ và người cao tuổi giữa ban ngày.",
-      testimoniesTitle: "Thẻ lời kể của người cao tuổi & gia đình",
-      testimoniesNote: "Lời kể tổng hợp ẩn danh phản ánh trải nghiệm Vùng Vịnh năm 2020–2021.",
-      clickToExpand: "Nhấn để mở rộng",
-      clickToCollapse: "Nhấn để thu gọn",
-      sourceNote: "Tổng hợp từ Stop AAPI Hate National Reports (3/2020 – 12/2021 / 2020–2022)."
+      intro: "Age, race, and gender can shape how people experience harassment and how they seek help. Read the research and accounts behind this memorial.",
     },
     zone4: {
       kicker: "Phân khu 4 · Áp bức nội tâm & suy ngẫm",
@@ -627,7 +558,7 @@ window.MemorialI18n = {
       messageLabel: "Lời nhắn *",
       messagePlaceholder: "Tôn vinh một người bà hoặc cam kết bạn sẽ làm gì...",
       submitBtn: "Đăng lên bức tường",
-      feedTitle: "Bức tường cộng đồng",
+      feedTitle: "Cam kết trên trình duyệt này",
       filterLabel: "Lọc bức tường",
       filterAll: "Tất cả",
       filterCandle: "Nến",
@@ -642,12 +573,6 @@ window.MemorialI18n = {
     footer: {
       title: "In Plain Sight: Đài tưởng niệm phụ nữ cao tuổi gốc Á trong COVID-19",
       credit: "Đồ án cuối kỳ Ethnic Studies — Ký ức, Bảo vệ & Đoàn kết. Kho lưu trữ tĩnh cho GitHub Pages.",
-      sourcesTitle: "Nguồn lịch sử & nghiên cứu chính",
-      source1: "Đạo luật Page 1875",
-      source2: "Đạo luật Bài trừ Người Hoa 1882",
-      source3: "Sắc lệnh Hành pháp 9066 (1942)",
-      source4: "Stop AAPI Hate National Reports (2020–2022)",
-      source5: "Ronald Takaki, A Different Mirror",
       backToTop: "↑ Lên đầu trang",
       resources: "Bảo vệ người cao tuổi",
       pledge: "Bức tường cam kết"
