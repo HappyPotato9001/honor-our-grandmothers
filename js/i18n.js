@@ -148,14 +148,14 @@ window.MemorialI18n = {
       eyebrow: "數碼紀念館與交叉性檔案",
       title: "光天化日之下",
       subtitle: "新冠期間針對亞裔年長女性的紀念館：交叉記憶、長者保護與團結",
-      lead: "新冠期間，種族、性別同年齡交織，令亞裔年長女性特別脆弱。光天化日之下嘅街頭襲擊、巴士同行人路上嘅言語騷擾，加上制度同鄰里未能保護，令好多祖母被迫困喺屋企。",
+      lead: "Stop AAPI Hate 統計由 2020 年 3 月至 2021 年 12 月有 824 宗針對 60 歲或以上亞裔美國成人嘅報告。灣區調查發現近一半年長亞裔因恐懼改變日常。本紀念館跟住呢啲研究——同組織護送、舉報同語言服務嘅人。",
       ctaArchive: "進入紀念館",
       ctaCandle: "點亮致敬燭光"
     },
     zone1: {
       kicker: "第一展區 · 歷史根源",
       title: "由《佩奇法案》到「永遠的外來者」",
-      intro: "亞裔長者嘅脆弱處境唔係 2020 年先開始。排斥法例同拘留制度長期將亞裔女性標籤為可疑外來者。",
+      intro: "國家公園管理局指 1875 年《佩奇法案》係第一條針對亞洲嘅限制性聯邦移民法。之後法例禁止華工、喺天使島扣留入境者，並在第 9066 號行政命令下監禁日裔。皮尤發現多數亞裔成人仍然話被當成外來人。",
       stepperLabel: "歷史里程碑",
       prev: "← 上一個",
       next: "下一個 →",
@@ -167,23 +167,23 @@ window.MemorialI18n = {
     zone2: {
       kicker: "第二展區 · 意識形態與制度壓迫",
       title: "代罪羔羊論述與語言無障礙缺口",
-      intro: "疫情言論喚醒十九世紀嘅疾病污名，而市政系統仍然講唔到我哋祖母嘅語言——令長者喺光天化日之下無人守護。",
+      intro: "皮尤研究中心 2021 年 4 月調查記錄咗疫情時期嘅指責同恐懼。RAND 其後喺洛杉磯縣訪問年長華人，顯示語言、交通同污名點樣阻礙仇恨事件後求助。",
     },
     zone3: {
       kicker: "第三展區 · 人際與交叉性傷害",
       title: "城市街頭上的種族、性別與年齡",
-      intro: "Age, race, and gender can shape how people experience harassment and how they seek help. Read the research and accounts behind this memorial.",
+      intro: "舉報數據、女性安全調查同灣區研究涵蓋唔同群體。連同謝小珍同馬桂英嘅報道，顯示年齡、種族同性別點樣喺日常街頭交織。",
     },
     zone4: {
       kicker: "第四展區 · 內化壓迫與反思",
       title: "深鎖家門之後",
-      intro: "當騷擾發生喺光天化日之下，傷害唔會止於大門。恐懼會化作沉默、戒備同孤立。",
+      intro: "Li 等發現單係恐懼已改變日常：灣區年長亞裔避免搭車、戶外運動、買餸同探朋友。用鏡子同前後對照，想想呢啲數字喺一個人一星期入面代表咩。",
       mirrorLabel: "反思之鏡",
-      mirrorPrompt: "「光天化日之下嘅街頭騷擾同暴力恐懼，點樣逼使我哋嘅祖母困喺家門背後——旁觀者同社區又有咩責任去打破共謀？」",
-      routineTitle: "新冠前後嘅日常生活對照",
-      routineToggleLabel: "切換新冠前後日常",
-      before: "之前",
-      after: "之後",
+      mirrorPrompt: "如果一位年長鄰居因為唔安全而唔再出門，你會點樣發現？你可以做啲咩幫助？",
+      routineTitle: "日常生活點樣改變",
+      routineToggleLabel: "比較疫情前後日常",
+      before: "疫情之前",
+      after: "疫情期間",
       walk: "晨運散步",
       market: "買餸落街",
       social: "社交生活"
@@ -191,7 +191,7 @@ window.MemorialI18n = {
     zone5: {
       kicker: "第五展區 · 抗爭與護老",
       title: "保護我們的祖母",
-      intro: "我哋嘅社區從來冇被動。喺屋崙同三藩市華埠，街坊護送長者、舉報仇恨，並建立跨族裔互助。",
+      intro: "CBS 報道 Compassion in Oakland 義工護送。Stop AAPI Hate 收集本展用到嘅多語言舉報。RAND 呼籲持續提供母語社區服務。",
       learnMore: "了解更多 ↗"
     },
     wall: {
@@ -264,14 +264,14 @@ window.MemorialI18n = {
       eyebrow: "数字纪念馆与交叉性档案",
       title: "光天化日之下",
       subtitle: "新冠期间针对亚裔老年女性的纪念馆：交叉记忆、长者保护与团结",
-      lead: "新冠期间，种族、性别与年龄交汇，使亚裔老年女性格外脆弱。光天化日之下的街头袭击、公交与人行道上的言语骚扰，以及制度与邻里未能保护，迫使许多祖母困居家中。",
+      lead: "Stop AAPI Hate 统计 2020 年 3 月至 2021 年 12 月有 824 起针对 60 岁及以上亚裔美国成年人的报告。湾区调查发现近一半年长亚裔因恐惧改变日常。本纪念馆跟随这些研究——以及组织护送、举报与语言服务的人们。",
       ctaArchive: "进入纪念馆",
       ctaCandle: "点亮致敬烛光"
     },
     zone1: {
       kicker: "第一展区 · 历史根源",
       title: "从《佩奇法案》到“永远的外国人”",
-      intro: "亚裔长者的脆弱处境并非始于 2020 年。排斥法律与拘留制度长期将亚裔女性标签为可疑的外来者。",
+      intro: "国家公园管理局称 1875 年《佩奇法案》是首部针对亚洲的限制性联邦移民法。之后法律禁止华工、在天使岛扣留入境者，并在第 9066 号行政命令下监禁日裔。皮尤发现多数亚裔成年人仍表示被当作外国人。",
       stepperLabel: "历史里程碑",
       prev: "← 上一个",
       next: "下一个 →",
@@ -283,23 +283,23 @@ window.MemorialI18n = {
     zone2: {
       kicker: "第二展区 · 意识形态与制度压迫",
       title: "替罪羊叙事与语言无障碍缺口",
-      intro: "疫情言论唤醒了十九世纪的疾病污名，而市政系统仍未能使用祖母们的语言——使长者在光天化日之下无人守护。",
+      intro: "皮尤研究中心 2021 年 4 月调查记录了疫情时期的指责与恐惧。RAND 随后在洛杉矶县访谈年长华人，显示语言、交通与污名如何阻碍仇恨事件后求助。",
     },
     zone3: {
       kicker: "第三展区 · 人际与交叉性伤害",
       title: "城市街头上的种族、性别与年龄",
-      intro: "Age, race, and gender can shape how people experience harassment and how they seek help. Read the research and accounts behind this memorial.",
+      intro: "举报数据、女性安全调查与湾区研究涵盖不同群体。连同谢小珍与马桂英的报道，显示年龄、种族与性别如何在日常街头交织。",
     },
     zone4: {
       kicker: "第四展区 · 内化压迫与反思",
       title: "紧闭家门之后",
-      intro: "当骚扰发生在光天化日之下，创伤并不会止步于家门。恐惧会化作沉默、高度警觉与孤立。",
+      intro: "Li 等发现仅恐惧就改变了日常：湾区年长亚裔避免乘车、户外运动、买菜与探访朋友。用镜子和前后对照，想想这些数字在一个人的一周里意味着什么。",
       mirrorLabel: "反思之镜",
-      mirrorPrompt: "“光天化日之下的街头骚扰与暴力恐惧，如何迫使我们的祖母困于家门背后——旁观者与社区又有何责任去结束共谋？”",
-      routineTitle: "新冠前后的日常生活对照",
-      routineToggleLabel: "切换新冠前后日常",
-      before: "之前",
-      after: "之后",
+      mirrorPrompt: "如果一位年长邻居因为不安全而不再出门，你会如何发现？你可以做什么来帮助？",
+      routineTitle: "日常生活如何改变",
+      routineToggleLabel: "比较疫情前后日常",
+      before: "疫情之前",
+      after: "疫情期间",
       walk: "晨间散步",
       market: "买菜出行",
       social: "社交生活"
@@ -307,7 +307,7 @@ window.MemorialI18n = {
     zone5: {
       kicker: "第五展区 · 抗争与护老",
       title: "保护我们的祖母",
-      intro: "我们的社区从未被动。在奥克兰与旧金山华埠，邻里护送长者、举报仇恨，并建立跨族裔互助。",
+      intro: "CBS 报道 Compassion in Oakland 义工护送。Stop AAPI Hate 收集本展所用的多语言举报。RAND 呼吁持续提供母语社区服务。",
       learnMore: "了解更多 ↗"
     },
     wall: {
@@ -380,14 +380,14 @@ window.MemorialI18n = {
       eyebrow: "Digital na Memorial at Interseksyonal na Arkibo",
       title: "In Plain Sight",
       subtitle: "Isang Memorial para sa Nakatatandang Kababaihang Asyano noong COVID-19: Alaala, Proteksyon, at Pagkakaisa",
-      lead: "Noong COVID-19, nagsanib ang lahi, kasarian, at edad upang gawing lubhang mahina ang mga nakatatandang kababaihang Asyano. Nangyari ang mga pag-atake sa araw sa harap ng madla; sinundan sila ng pang-aabuso sa tren at kalye; at marami ang napilitang manatili sa bahay.",
+      lead: "Nagbilang ang Stop AAPI Hate ng 824 ulat laban sa Asian American adults 60+ mula Marso 2020 hanggang Disyembre 2021. Sa Bay Area survey, halos kalahati ng older Asian adults ang nagbago ng araw-araw dahil sa takot. Sinusunod ng memorial ang pananaliksik—at ang mga taong nag-organisa ng escorts, reporting, at language access.",
       ctaArchive: "Pasukin ang Memorial",
       ctaCandle: "Magsindi ng Kandila"
     },
     zone1: {
       kicker: "Sona 1 · Mga Ugat sa Kasaysayan",
       title: "Mula sa Page Act hanggang sa Habambuhay na Dayuhan",
-      intro: "Hindi nagsimula noong 2020 ang panganib sa mga nakatatandang Asyano. Matagal nang itinuring ng mga batas ang kababaihang Asyano bilang dayuhan.",
+      intro: "Tinawag ng National Park Service ang Page Act of 1875 bilang unang restrictive federal immigration law laban sa Asya. Sinundan ito ng pagbabawal sa Chinese laborers, detensyon sa Angel Island, at incarcerasyon ng Japanese Americans sa ilalim ng EO 9066. Ayon sa Pew, karamihan sa Asian adults ay tinuturing pa ring dayuhan.",
       stepperLabel: "Mga yugto sa kasaysayan",
       prev: "← Nakaraan",
       next: "Susunod →",
@@ -399,23 +399,23 @@ window.MemorialI18n = {
     zone2: {
       kicker: "Sona 2 · Ideolohikal at Institusyonal na Pang-aapi",
       title: "Pagsisi at Hadlang sa Wika",
-      intro: "Binuhay ng pandemya ang lumang stereotype ng sakit habang kulang pa rin ang serbisyo sa wika ng ating mga lola.",
+      intro: "Itinala ng Pew Research Center noong Abril 2021 ang pagsisi at takot sa pandemya. Ipinakita ng RAND study sa Los Angeles County kung paano hinadlangan ng wika, transportasyon, at stigma ang paghingi ng tulong pagkatapos ng hate incidents.",
     },
     zone3: {
       kicker: "Sona 3 · Personal at Interseksyonal na Pinsala",
       title: "Lahi, Kasarian, at Edad sa Kalye",
-      intro: "Age, race, and gender can shape how people experience harassment and how they seek help. Read the research and accounts behind this memorial.",
+      intro: "Iba’t ibang populasyon ang saklaw ng reporting data, women’s safety surveys, at Bay Area research. Kasama ang ulat tungkol kay Xiao Zhen Xie at GuiYing Ma, ipinapakita nila kung paano nagsasalubong ang edad, lahi, at kasarian sa karaniwang kalye.",
     },
     zone4: {
       kicker: "Sona 4 · Panloob na Pasanin at Pagninilay",
       title: "Sa Likod ng Saradong Pinto",
-      intro: "Kapag nangyayari ang pang-aabuso sa harap ng madla, hindi nagtatapos ang takot sa pintuan—pumapasok ito sa tahanan bilang katahimikan at pag-iisa.",
+      intro: "Ayon kay Li et al., sapat na ang takot para baguhin ang routine: umiwas ang older Bay Area Asian adults sa transit, outdoor exercise, grocery, at bisita sa kaibigan. Gamitin ang salamin at before/after routine para isipin ang ibig sabihin ng mga numerong iyon sa isang linggo.",
       mirrorLabel: "Ang Salamin ng Pagninilay",
-      mirrorPrompt: "\"Paano pinilit ng pang-aabuso sa kalye ang ating mga lola na magkulong sa tahanan—at ano ang responsibilidad ng mga saksi at komunidad?\"",
-      routineTitle: "Araw-araw Bago at Pagkatapos ng COVID-19",
-      routineToggleLabel: "Palitan ang bago/pagkatapos",
-      before: "Bago",
-      after: "Pagkatapos",
+      mirrorPrompt: "Kung tumigil nang lumabas ang isang nakatatandang kapitbahay dahil hindi siya ligtas, paano mo ito mapapansin? Ano ang magagawa mo para tumulong?",
+      routineTitle: "Paano Nagbabago ang Araw-araw",
+      routineToggleLabel: "Ihambing ang bago at sa panahon ng pandemya",
+      before: "Bago ang pandemya",
+      after: "Sa panahon ng pandemya",
       walk: "Paglalakad tuwing umaga",
       market: "Pagpunta sa palengke",
       social: "Buhay panlipunan"
@@ -423,7 +423,7 @@ window.MemorialI18n = {
     zone5: {
       kicker: "Sona 5 · Paglaban at Proteksyon",
       title: "Pagprotekta sa Ating mga Lola",
-      intro: "Hindi kailanman nanahimik ang komunidad. Sa Oakland at San Francisco Chinatown, sinamahan ng mga kapitbahay ang mga nakatatanda at nagtulungan.",
+      intro: "Iniulat ng CBS News ang volunteer escorts ng Compassion in Oakland. Kinolekta ng Stop AAPI Hate ang multilingual reports na ginamit dito. Hinihimok ng RAND ang tuloy-tuloy na in-language community services.",
       learnMore: "Alamin pa ↗"
     },
     wall: {
@@ -496,14 +496,14 @@ window.MemorialI18n = {
       eyebrow: "Đài tưởng niệm số & Lưu trữ liên tầng",
       title: "In Plain Sight",
       subtitle: "Đài tưởng niệm phụ nữ cao tuổi gốc Á bị nhắm đến trong COVID-19: Ký ức, Bảo vệ & Đoàn kết",
-      lead: "Trong COVID-19, chủng tộc, giới tính và tuổi tác hội tụ khiến phụ nữ cao tuổi gốc Á đặc biệt dễ tổn thương. Các vụ hành hung ban ngày xảy ra giữa ban ngày; quấy rối theo họ trên xe buýt và vỉa hè; nhiều người buộc phải ở nhà khi hệ thống thất bại.",
+      lead: "Stop AAPI Hate ghi nhận 824 báo cáo chống người Mỹ gốc Á từ 60 tuổi (3/2020–12/2021). Khảo sát Vùng Vịnh thấy gần nửa người Á cao tuổi đổi sinh hoạt vì sợ. Triển lãm này theo các nghiên cứu đó—và những người tổ chức hộ tống, báo cáo và hỗ trợ ngôn ngữ.",
       ctaArchive: "Vào đài tưởng niệm",
       ctaCandle: "Thắp nến tri ân"
     },
     zone1: {
       kicker: "Phân khu 1 · Nguồn gốc lịch sử",
       title: "Từ Đạo luật Page đến 'Người ngoại quốc vĩnh viễn'",
-      intro: "Sự tổn thương của người cao tuổi gốc Á không bắt đầu từ 2020. Luật bài trừ từ lâu đã gắn nhãn phụ nữ gốc Á là người ngoài đáng ngờ.",
+      intro: "National Park Service gọi Đạo luật Page 1875 là luật nhập cư liên bang hạn chế đầu tiên nhắm vào châu Á. Sau đó luật cấm lao động Hoa, giam giữ tại Angel Island, và giam người gốc Nhật theo EO 9066. Pew thấy đa số người lớn gốc Á vẫn bị coi là người nước ngoài.",
       stepperLabel: "Các mốc lịch sử",
       prev: "← Trước",
       next: "Tiếp →",
@@ -515,23 +515,23 @@ window.MemorialI18n = {
     zone2: {
       kicker: "Phân khu 2 · Áp bức tư tưởng & thể chế",
       title: "Đổ lỗi & Rào cản ngôn ngữ",
-      intro: "Luận điệu đại dịch đánh thức định kiến bệnh dịch thế kỷ 19 trong khi hệ thống đô thị vẫn không nói được ngôn ngữ của các bà.",
+      intro: "Khảo sát Pew tháng 4/2021 ghi nhận đổ lỗi và sợ hãi thời dịch. Nghiên cứu RAND tại hạt Los Angeles cho thấy ngôn ngữ, giao thông và kỳ thị cản trở việc tìm trợ giúp sau sự cố thù hận.",
     },
     zone3: {
       kicker: "Phân khu 3 · Tổn hại liên nhân & liên tầng",
       title: "Chủng tộc, Giới tính và Tuổi tác trên đường phố",
-      intro: "Age, race, and gender can shape how people experience harassment and how they seek help. Read the research and accounts behind this memorial.",
+      intro: "Dữ liệu báo cáo, khảo sát an toàn phụ nữ và nghiên cứu Vùng Vịnh mô tả các nhóm khác nhau. Cùng tin về Xiao Zhen Xie và GuiYing Ma, chúng cho thấy tuổi, chủng tộc và giới gặp nhau trên phố thường ngày.",
     },
     zone4: {
       kicker: "Phân khu 4 · Áp bức nội tâm & suy ngẫm",
       title: "Sau cánh cửa khép kín",
-      intro: "Khi quấy rối xảy ra giữa ban ngày, nỗi sợ không dừng ngoài cửa—nó lắng thành im lặng và cô lập trong nhà.",
+      intro: "Li et al. thấy chỉ riêng nỗi sợ đã đổi thói quen: người Á cao tuổi Vùng Vịnh tránh xe buýt, tập ngoài trời, đi chợ và thăm bạn. Dùng gương và trước/sau để nghĩ những con số ấy nghĩa là gì trong một tuần của ai đó.",
       mirrorLabel: "Chiếc gương suy ngẫm",
-      mirrorPrompt: "\"Quấy rối đường phố và nỗi sợ bạo lực giữa ban ngày đã buộc các bà phải cô lập sau cánh cửa như thế nào—và người chứng kiến cùng cộng đồng có trách nhiệm gì?\"",
-      routineTitle: "Nhịp sống hàng ngày trước & sau COVID-19",
-      routineToggleLabel: "Chuyển trước/sau COVID-19",
-      before: "Trước",
-      after: "Sau",
+      mirrorPrompt: "Nếu một hàng xóm cao tuổi ngừng ra ngoài vì thấy không an toàn, bạn nhận ra thế nào? Bạn có thể làm gì để giúp?",
+      routineTitle: "Nhịp sống hàng ngày thay đổi ra sao",
+      routineToggleLabel: "So sánh trước và trong đại dịch",
+      before: "Trước đại dịch",
+      after: "Trong đại dịch",
       walk: "Đi bộ buổi sáng",
       market: "Đi chợ",
       social: "Đời sống xã hội"
@@ -539,7 +539,7 @@ window.MemorialI18n = {
     zone5: {
       kicker: "Phân khu 5 · Kháng cự & bảo vệ",
       title: "Bảo vệ các bà của chúng ta",
-      intro: "Cộng đồng chưa bao giờ thụ động. Tại Chinatown Oakland và San Francisco, hàng xóm hộ tống các cụ, báo cáo thù ghét và xây dựng tương trợ liên sắc tộc.",
+      intro: "CBS đưa tin đội hộ tống tình nguyện Compassion in Oakland. Stop AAPI Hate thu thập báo cáo đa ngôn ngữ dùng trong triển lãm này. RAND kêu gọi dịch vụ cộng đồng ngôn ngữ mẹ đẻ bền vững.",
       learnMore: "Tìm hiểu thêm ↗"
     },
     wall: {

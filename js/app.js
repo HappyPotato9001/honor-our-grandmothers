@@ -144,6 +144,91 @@
     if (countEl) countEl.textContent = String(state.candleCount);
   }
 
+  function appendCitedText(container, bodyText, citeHref, citeLabel) {
+    container.appendChild(document.createTextNode(bodyText + " "));
+    if (citeHref && citeLabel) {
+      const link = document.createElement("a");
+      link.href = citeHref;
+      link.textContent = citeLabel;
+      container.appendChild(link);
+    }
+  }
+
+  function renderZone2() {
+    const grid = document.getElementById("zone-2-grid");
+    if (!grid || !window.MemorialData.zone2Articles) return;
+    grid.textContent = "";
+    grid.lang = state.lang === "yue" ? "zh-Hant" : state.lang === "zh" ? "zh-Hans" : state.lang;
+
+    window.MemorialData.zone2Articles.forEach((item) => {
+      const article = document.createElement("article");
+      const h3 = document.createElement("h3");
+      h3.textContent = localized(item.title);
+      const p = document.createElement("p");
+      appendCitedText(p, localized(item.body), item.citeHref, localized(item.citeLabel));
+      article.append(h3, p);
+      grid.appendChild(article);
+    });
+  }
+
+  function renderZone3() {
+    const data = window.MemorialData;
+    const statsEl = document.getElementById("zone-3-stats");
+    const methodsEl = document.getElementById("zone-3-methods-note");
+    const voiceEl = document.getElementById("zone-3-voice");
+    const accountsEl = document.getElementById("zone-3-accounts");
+    const closingEl = document.getElementById("zone-3-closing-note");
+    if (!statsEl || !methodsEl || !voiceEl || !accountsEl || !closingEl) return;
+
+    const contentLang = state.lang === "yue" ? "zh-Hant" : state.lang === "zh" ? "zh-Hans" : state.lang;
+    [statsEl, methodsEl, voiceEl, accountsEl, closingEl].forEach((el) => {
+      el.lang = contentLang;
+    });
+
+    statsEl.textContent = "";
+    (data.zone3Stats || []).forEach((stat) => {
+      const card = document.createElement("article");
+      card.className = `stat-card${stat.variant === "crimson" ? " stat-card--crimson" : " stat-card--amber"}`;
+      const value = document.createElement("div");
+      value.className = "stat-value";
+      value.textContent = stat.value;
+      const p = document.createElement("p");
+      p.textContent = localized(stat.body);
+      const a = document.createElement("a");
+      a.href = stat.citeHref;
+      a.textContent = localized(stat.citeLabel);
+      card.append(value, p, a);
+      statsEl.appendChild(card);
+    });
+
+    methodsEl.textContent = localized(data.zone3MethodsNote);
+
+    voiceEl.textContent = "";
+    const quote = document.createElement("blockquote");
+    quote.textContent = localized(data.zone3Voice.quote);
+    const caption = document.createElement("figcaption");
+    appendCitedText(
+      caption,
+      localized(data.zone3Voice.caption),
+      data.zone3Voice.citeHref,
+      localized(data.zone3Voice.citeLabel)
+    );
+    voiceEl.append(quote, caption);
+
+    accountsEl.textContent = "";
+    (data.zone3Accounts || []).forEach((item) => {
+      const article = document.createElement("article");
+      const h3 = document.createElement("h3");
+      h3.textContent = localized(item.title);
+      const p = document.createElement("p");
+      appendCitedText(p, localized(item.body), item.citeHref, localized(item.citeLabel));
+      article.append(h3, p);
+      accountsEl.appendChild(article);
+    });
+
+    closingEl.textContent = localized(data.zone3ClosingNote);
+  }
+
   /* Zone 1 */
   function renderZone1() {
     const items = window.MemorialData.timeline;
@@ -344,6 +429,14 @@
       row.append(label, p);
       routineEl.appendChild(row);
     });
+
+    const noteEl = document.getElementById("zone-4-routine-note");
+    const noteData = window.MemorialData.zone4RoutineNote;
+    if (noteEl && noteData) {
+      noteEl.textContent = "";
+      noteEl.lang = state.lang === "yue" ? "zh-Hant" : state.lang === "zh" ? "zh-Hans" : state.lang;
+      appendCitedText(noteEl, localized(noteData.text), noteData.citeHref, localized(noteData.citeLabel));
+    }
   }
 
   /* Zone 5 */
@@ -477,6 +570,8 @@
     applyAccessibilityState();
     applyStaticTranslations();
     renderZone1();
+    renderZone2();
+    renderZone3();
     renderZone4();
     renderZone5();
     renderPledgeWall();
